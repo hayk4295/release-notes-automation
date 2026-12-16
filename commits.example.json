@@ -1,0 +1,9 @@
+[
+  {"id": "a1a1a1a1", "subject": "feat(exports)!: use ISO dates in reports"},
+  {"id": "b2b2b2b2", "subject": "fix(import): keep leading zeroes in asset IDs"},
+  {"id": "c3c3c3c3", "subject": "perf(filters): build the asset index once"},
+  {"id": "d4d4d4d4", "subject": "docs: explain the empty-report message"},
+  {"id": "e5e5e5e5", "subject": "test: cover imports with missing headings"},
+  {"id": "f6f6f6f6", "subject": "Update the sample inventory"},
+  {"id": "a7a7a7a7", "subject": "chore: remove the old reader", "body": "BREAKING CHANGE: old exports need the new reader."}
+]
